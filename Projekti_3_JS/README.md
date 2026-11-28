@@ -16,15 +16,14 @@ Voi klikata tehdyt tehtävät ja viereen tulee "Valmis!"
 Voi poistaa tehtäviä
 
 Verkkolinkit
-Julkaistu sovellus: Lisää tähän GitHub Pages -osoite
-GitHub-repositorio: Lisää tähän repositorion osoite
+Julkaistu sovellus: Netlify https://exquisite-cascaron-0010ab.netlify.app/
+GitHub-repositorio: https://github.com/sophieandonov/Projekti_3_JS.git
 
 Kuvaile lyhyesti sovelluksen tarkoitus ja tärkeimmät toiminnot.
 
 HTML – sivun rakenne
 CSS – ulkoasu ja asettelu
 JavaScript – toiminnallisuus, DOM-skriptaus ja lomakkeiden validointi
-Sovelluksen käyttö
 
 Tunnetut virheet / puutteet
 Ei tunnettuja virheitä.
