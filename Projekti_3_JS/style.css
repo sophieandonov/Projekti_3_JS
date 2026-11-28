@@ -1,0 +1,148 @@
+* Yleiset perusasetukset */
+
+{
+box-sizing: border-box;
+}
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f6f6f6;
+margin: 0;
+padding: 0;
+color: #333333;
+text-align: center;
+}
+
+/* Yläpalkki */
+.header {
+background-color: #5c9665;
+color: #ffffff;
+padding: 26px 15px;
+box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.header h1 {
+margin: 0;
+font-size: 2rem;
+font-weight: 700;
+}
+
+/* Pääsisällön kehys */
+.container {
+max-width: 560px;
+margin: 42px auto;
+padding: 0 15px;
+}
+
+/* Tehtäväkortin ulkoasu */
+.todo-card {
+background-color: #ffffff;
+padding: 32px 30px;
+border-radius: 12px;
+box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+text-align: left;
+}
+
+.todo-card h2 {
+margin-top: 0;
+color: #1e293b;
+font-size: 1.4rem;
+margin-bottom: 22px;
+text-align: center;
+font-weight: 700;
+}
+
+/* Lomake ja syöttökenttä */
+.todo-form {
+display: flex;
+gap: 10px;
+margin-bottom: 24px;
+}
+
+.todo-form input {
+flex: 1;
+padding: 12px 14px;
+border: 1px solid #d1d5db;
+border-radius: 6px;
+font-size: 0.98rem;
+color: #333333;
+outline: none;
+transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.todo-form input:focus {
+border-color: #799deb;
+box-shadow: 0 0 0 3px rgba(121, 157, 235, 0.2);
+}
+
+.todo-form button {
+background-color: #799deb;
+color: #ffffff;
+border: none;
+padding: 12px 20px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 0.98rem;
+font-weight: bold;
+transition: background-color 0.2s ease;
+}
+
+.todo-form button:hover {
+background-color: #5b85e0;
+}
+
+/* Tehtävälista ja yksittäiset rivit */
+.todo-list {
+list-style: none;
+padding: 0;
+margin: 0;
+}
+
+.todo-item {
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 14px 4px;
+border-bottom: 1px solid #ececec;
+}
+
+.todo-item:last-child {
+border-bottom: none;
+}
+
+.todo-checkbox {
+width: 17px;
+height: 17px;
+cursor: pointer;
+accent-color: #799deb;
+}
+
+.todo-text {
+flex: 1;
+margin-left: 14px;
+font-size: 0.98rem;
+color: #222222;
+}
+
+/* Tehdyn tehtävän yliviivaus */
+.todo-item.completed .todo-text {
+text-decoration: line-through;
+color: #888888;
+}
+
+/* Poistopainike */
+.delete-btn {
+background-color: #e65353;
+color: #ffffff;
+border: none;
+padding: 7px 14px;
+border-radius: 5px;
+cursor: pointer;
+font-size: 0.88rem;
+font-weight: 500;
+transition: background-color 0.2s ease;
+}
+
+.delete-btn:hover {
+background-color: #c93b3b;
+}
