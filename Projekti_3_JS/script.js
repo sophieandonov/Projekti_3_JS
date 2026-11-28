@@ -1,8 +1,6 @@
 function alustaSovellus() {
     const onJQuery = typeof window.jQuery !== "undefined" && typeof window.$ === "function";
 
-    // Apufunktio varoitukselle: käyttää SweetAlert2:ta jos ladattu, muuten selaimen varoitusta
-    function naytaVaroitus(viesti) {
         if (typeof Swal !== "undefined" && typeof Swal.fire === "function") {
             Swal.fire({
                 icon: "warning",
@@ -15,7 +13,6 @@ function alustaSovellus() {
         }
     }
 
-    // Apufunktio konfetille: käyttää canvas-confetti:a jos ladattu
     function laukaiseKonfetti() {
         if (typeof confetti === "function") {
             confetti({
@@ -26,7 +23,6 @@ function alustaSovellus() {
         }
     }
 
-    // Pieni visuaalinen palaute, joka toimii aina myös ilman ulkoisia kirjastoja
     function naytaPikapalaute($kohde, viesti) {
         try {
             if (onJQuery) {
@@ -84,7 +80,6 @@ function alustaSovellus() {
         const $todoInput = $("#todoInput");
         const $todoList = $("#todoList");
 
-        // Lisää uuden tehtävän jQueryn avulla ja animoi sen sisään
         if ($todoForm.length && $todoInput.length && $todoList.length) {
             $todoForm.on("submit", function (event) {
                 try {
@@ -128,7 +123,6 @@ function alustaSovellus() {
             });
         }
 
-        // Merkitsee tehtävän tehdyksi ja laukaisee konfettiefektin
         $todoList.on("change", ".todo-checkbox", function () {
             try {
                 const $li = $(this).closest(".todo-item");
@@ -145,7 +139,6 @@ function alustaSovellus() {
             }
         });
 
-        // Poistaa tehtävän pehmeällä jQuery-animaatiolla
         $todoList.on("click", ".delete-btn", function () {
             try {
                 const $li = $(this).closest(".todo-item");
@@ -157,7 +150,7 @@ function alustaSovellus() {
             }
         });
     } else {
-        // Vararatkaisu tavallisella JavaScriptillä, jos jQuery ei ole latautunut
+        
         const todoForm = document.querySelector("#todoForm");
         const todoInput = document.querySelector("#todoInput");
         const todoList = document.querySelector("#todoList");
